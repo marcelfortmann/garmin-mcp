@@ -1,6 +1,6 @@
 {
   "name": "garmin-mcp",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Local, read-only Garmin Connect MCP server for Claude Desktop (stdio).",
   "keywords": [
     "mcp",
